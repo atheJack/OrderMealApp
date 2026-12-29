@@ -4,18 +4,51 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/OrderMealApp.iml" filepath="$PROJECT_DIR$/.idea/modules/OrderMealApp.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/OrderMealApp.app.iml" filepath="$PROJECT_DIR$/.idea/modules/app/OrderMealApp.app.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/OrderMealApp.app.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/OrderMealApp.app.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/OrderMealApp.app.main.iml" filepath="$PROJECT_DIR$/.idea/modules/app/OrderMealApp.app.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/app/OrderMealApp.app.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/app/OrderMealApp.app.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/common/OrderMealApp.common.iml" filepath="$PROJECT_DIR$/.idea/modules/common/OrderMealApp.common.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/common/OrderMealApp.common.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/common/OrderMealApp.common.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/common/OrderMealApp.common.main.iml" filepath="$PROJECT_DIR$/.idea/modules/common/OrderMealApp.common.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/common/OrderMealApp.common.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/common/OrderMealApp.common.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/OrderMealApp.module.iml" filepath="$PROJECT_DIR$/.idea/modules/module/OrderMealApp.module.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/OrderMealApp.module-api.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/OrderMealApp.module-api.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/app-api/OrderMealApp.module-api.app-api.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/app-api/OrderMealApp.module-api.app-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/app-api/OrderMealApp.module-api.app-api.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/app-api/OrderMealApp.module-api.app-api.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/app-api/OrderMealApp.module-api.app-api.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/app-api/OrderMealApp.module-api.app-api.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/app-api/OrderMealApp.module-api.app-api.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/app-api/OrderMealApp.module-api.app-api.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/common-api/OrderMealApp.module-api.common-api.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/common-api/OrderMealApp.module-api.common-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/common-api/OrderMealApp.module-api.common-api.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/common-api/OrderMealApp.module-api.common-api.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/common-api/OrderMealApp.module-api.common-api.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/common-api/OrderMealApp.module-api.common-api.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/common-api/OrderMealApp.module-api.common-api.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/common-api/OrderMealApp.module-api.common-api.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/login-api/OrderMealApp.module-api.login-api.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/login-api/OrderMealApp.module-api.login-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/login-api/OrderMealApp.module-api.login-api.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/login-api/OrderMealApp.module-api.login-api.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/login-api/OrderMealApp.module-api.login-api.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/login-api/OrderMealApp.module-api.login-api.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/login-api/OrderMealApp.module-api.login-api.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/login-api/OrderMealApp.module-api.login-api.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/meal-api/OrderMealApp.module-api.meal-api.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/meal-api/OrderMealApp.module-api.meal-api.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/meal-api/OrderMealApp.module-api.meal-api.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/meal-api/OrderMealApp.module-api.meal-api.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/meal-api/OrderMealApp.module-api.meal-api.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/meal-api/OrderMealApp.module-api.meal-api.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module-api/meal-api/OrderMealApp.module-api.meal-api.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module-api/meal-api/OrderMealApp.module-api.meal-api.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/login/OrderMealApp.module.login.iml" filepath="$PROJECT_DIR$/.idea/modules/module/login/OrderMealApp.module.login.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/login/OrderMealApp.module.login.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/login/OrderMealApp.module.login.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/login/OrderMealApp.module.login.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module/login/OrderMealApp.module.login.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/login/OrderMealApp.module.login.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/login/OrderMealApp.module.login.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/main/OrderMealApp.module.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module/main/OrderMealApp.module.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/main/OrderMealApp.module.main.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/main/OrderMealApp.module.main.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/main/OrderMealApp.module.main.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module/main/OrderMealApp.module.main.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/main/OrderMealApp.module.main.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/main/OrderMealApp.module.main.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/manager/OrderMealApp.module.manager.iml" filepath="$PROJECT_DIR$/.idea/modules/module/manager/OrderMealApp.module.manager.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/manager/OrderMealApp.module.manager.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/manager/OrderMealApp.module.manager.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/manager/OrderMealApp.module.manager.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module/manager/OrderMealApp.module.manager.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/manager/OrderMealApp.module.manager.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/manager/OrderMealApp.module.manager.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/meal/OrderMealApp.module.meal.iml" filepath="$PROJECT_DIR$/.idea/modules/module/meal/OrderMealApp.module.meal.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/meal/OrderMealApp.module.meal.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/meal/OrderMealApp.module.meal.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/meal/OrderMealApp.module.meal.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module/meal/OrderMealApp.module.meal.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/meal/OrderMealApp.module.meal.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/meal/OrderMealApp.module.meal.unitTest.iml" />
       <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/order/OrderMealApp.module.order.iml" filepath="$PROJECT_DIR$/.idea/modules/module/order/OrderMealApp.module.order.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/order/OrderMealApp.module.order.androidTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/order/OrderMealApp.module.order.androidTest.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/order/OrderMealApp.module.order.main.iml" filepath="$PROJECT_DIR$/.idea/modules/module/order/OrderMealApp.module.order.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/module/order/OrderMealApp.module.order.unitTest.iml" filepath="$PROJECT_DIR$/.idea/modules/module/order/OrderMealApp.module.order.unitTest.iml" />
     </modules>
   </component>
 </project>
